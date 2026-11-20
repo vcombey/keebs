@@ -1,0 +1,4258 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-20T20:44:23",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.7",
+    "schematic_parity": [],
+    "source": "Corne36-PCB.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 9 [/Switches/COL8_LINK_1] of SW_R1C8 on B.Cu",
+                    "pos": {
+                        "x": 178.658033,
+                        "y": 61.41368
+                    },
+                    "uuid": "703184a7-0dfc-417b-8579-1b934d69bea7"
+                },
+                {
+                    "description": "Pad 1 [/Switches/COL8_LINK_1] of SW_R2C8 on B.Cu",
+                    "pos": {
+                        "x": 187.650474,
+                        "y": 97.226645
+                    },
+                    "uuid": "42487dec-ea7c-4578-a16e-69673d438d43"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW2_LINK_6] of SW_R2C6 on B.Cu",
+                    "pos": {
+                        "x": 102.75597,
+                        "y": 92.149827
+                    },
+                    "uuid": "adc8cf22-7ae9-40a2-9fe7-5cab0280a442"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW2_LINK_6] of SW_R2C8 on B.Cu",
+                    "pos": {
+                        "x": 194.24403,
+                        "y": 92.149827
+                    },
+                    "uuid": "ae7f510f-260a-446b-b5b7-e1a33cc31be0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW2_LINK_7] of SW_R2C8 on B.Cu",
+                    "pos": {
+                        "x": 176.784095,
+                        "y": 95.861051
+                    },
+                    "uuid": "ef48b9d7-ffd2-4151-a21d-5b560fdd94fa"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW2_LINK_7] of SW_R2C9 on B.Cu",
+                    "pos": {
+                        "x": 213.605336,
+                        "y": 85.600006
+                    },
+                    "uuid": "30ecca7b-3741-44e6-857a-5d807dd0677e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/LED_COL8] on F.Cu, length 0.5800 mm",
+                    "pos": {
+                        "x": 44.6956,
+                        "y": 140.902
+                    },
+                    "uuid": "ce942077-0a7b-4755-9e9c-1cc8f94ffae6"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL8] of SW_R5C8 on B.Cu",
+                    "pos": {
+                        "x": 171.983569,
+                        "y": 127.067671
+                    },
+                    "uuid": "be23b0e6-a2e6-4c33-8c06-cf71feee688d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL8] of SW_R5C8 on B.Cu",
+                    "pos": {
+                        "x": 171.983569,
+                        "y": 127.067671
+                    },
+                    "uuid": "be23b0e6-a2e6-4c33-8c06-cf71feee688d"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL8] of SW_R3C8 on B.Cu",
+                    "pos": {
+                        "x": 179.975539,
+                        "y": 110.875616
+                    },
+                    "uuid": "98afa017-944e-41bc-a905-41028dee9427"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL8] of SW_R2C8 on B.Cu",
+                    "pos": {
+                        "x": 176.014822,
+                        "y": 92.241904
+                    },
+                    "uuid": "4659cdc7-19c3-45c2-affb-0454479f8f35"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL8] of SW_R1C8 on B.Cu",
+                    "pos": {
+                        "x": 172.054104,
+                        "y": 73.608193
+                    },
+                    "uuid": "cdac77b0-2dff-46a3-ba9c-168bdda0ca91"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL8] of SW_R3C8 on B.Cu",
+                    "pos": {
+                        "x": 179.975539,
+                        "y": 110.875616
+                    },
+                    "uuid": "98afa017-944e-41bc-a905-41028dee9427"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL8] of SW_R2C8 on B.Cu",
+                    "pos": {
+                        "x": 176.014822,
+                        "y": 92.241904
+                    },
+                    "uuid": "4659cdc7-19c3-45c2-affb-0454479f8f35"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW2_LINK_7] of SW_R2C8 on B.Cu",
+                    "pos": {
+                        "x": 192.705483,
+                        "y": 84.911535
+                    },
+                    "uuid": "9fb77736-9b9c-4709-953f-075bfaf8c9fb"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW2_LINK_7] of SW_R2C9 on B.Cu",
+                    "pos": {
+                        "x": 194.606854,
+                        "y": 82.072937
+                    },
+                    "uuid": "12c70be2-20fc-40e4-87dc-0ad89187452b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW2_LINK_6] of SW_R2C6 on B.Cu",
+                    "pos": {
+                        "x": 121.754452,
+                        "y": 88.622758
+                    },
+                    "uuid": "9354493b-aa22-495f-af9b-62b122efd5c9"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW2_LINK_6] of SW_R2C8 on B.Cu",
+                    "pos": {
+                        "x": 175.245548,
+                        "y": 88.622758
+                    },
+                    "uuid": "9bc321f6-b4ad-44c1-b8b4-1860bbf7b85e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 9 [/Switches/COL8_LINK_2] of SW_R2C8 on B.Cu",
+                    "pos": {
+                        "x": 182.618751,
+                        "y": 80.047391
+                    },
+                    "uuid": "ee7057ec-e9f2-4703-8a6f-99b27f292891"
+                },
+                {
+                    "description": "Pad 1 [/Switches/COL8_LINK_2] of SW_R3C8 on B.Cu",
+                    "pos": {
+                        "x": 191.611191,
+                        "y": 115.860357
+                    },
+                    "uuid": "efc80d73-a1b7-4d06-aecd-a57d358ea79b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/Switches/COL8_LINK_3] of SW_R5C8 on B.Cu",
+                    "pos": {
+                        "x": 172.13592,
+                        "y": 139.725193
+                    },
+                    "uuid": "05ee6a69-217d-479c-b432-178bcfe50ebd"
+                },
+                {
+                    "description": "Pad 9 [/Switches/COL8_LINK_3] of SW_R3C8 on B.Cu",
+                    "pos": {
+                        "x": 186.579468,
+                        "y": 98.681103
+                    },
+                    "uuid": "8e11a174-7075-4910-bc7e-02eae2074f16"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW5_LINK_3] of SW_R5C6 on B.Cu",
+                    "pos": {
+                        "x": 117.552643,
+                        "y": 143.699098
+                    },
+                    "uuid": "03b701ab-94e6-4a05-8313-41d65c8774aa"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW5_LINK_3] of SW_R5C8 on B.Cu",
+                    "pos": {
+                        "x": 179.447357,
+                        "y": 143.699098
+                    },
+                    "uuid": "f9d29860-5e08-4ede-aed9-780f1a476d85"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW5_LINK_4] of SW_R5C8 on B.Cu",
+                    "pos": {
+                        "x": 168.985658,
+                        "y": 129.236202
+                    },
+                    "uuid": "7dc0ed77-1bfd-40ab-878b-db17c90a3ffe"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW5_LINK_4] of SW_R5C9 on B.Cu",
+                    "pos": {
+                        "x": 211.18886,
+                        "y": 127.718963
+                    },
+                    "uuid": "5634ba41-77a9-410d-9ce7-dd762dbce57d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW5_LINK_4] of SW_R5C8 on B.Cu",
+                    "pos": {
+                        "x": 185.443178,
+                        "y": 139.362036
+                    },
+                    "uuid": "a0d2ac85-6901-4226-8f74-fe8cd599375e"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW5_LINK_4] of SW_R5C9 on B.Cu",
+                    "pos": {
+                        "x": 191.871709,
+                        "y": 128.198747
+                    },
+                    "uuid": "7989f51a-01f9-4d60-aac1-65b0d3be352e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW5_LINK_3] of SW_R5C6 on B.Cu",
+                    "pos": {
+                        "x": 122.01852,
+                        "y": 124.89914
+                    },
+                    "uuid": "cbf9b8cd-99ef-49ec-a168-c999bb6dd936"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW5_LINK_3] of SW_R5C8 on B.Cu",
+                    "pos": {
+                        "x": 174.98148,
+                        "y": 124.89914
+                    },
+                    "uuid": "5c9a2e9e-7e36-4a5a-8f62-f4e76b345528"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 9 [/Switches/COL9_LINK_1] of SW_R1C9 on B.Cu",
+                    "pos": {
+                        "x": 198.019339,
+                        "y": 54.863858
+                    },
+                    "uuid": "f58cc768-c19c-416b-9ff2-cabe2c34dd04"
+                },
+                {
+                    "description": "Pad 1 [/Switches/COL9_LINK_1] of SW_R2C9 on B.Cu",
+                    "pos": {
+                        "x": 207.01178,
+                        "y": 90.676824
+                    },
+                    "uuid": "7ef4df16-d66e-4f88-9a2d-5c752514b0ef"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW2_LINK_8] of SW_R2C9 on B.Cu",
+                    "pos": {
+                        "x": 196.145401,
+                        "y": 89.31123
+                    },
+                    "uuid": "3dcd0873-68e2-49aa-99c9-b586141091e6"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW2_LINK_8] of SW_R2C10 on B.Cu",
+                    "pos": {
+                        "x": 232.966643,
+                        "y": 79.050185
+                    },
+                    "uuid": "709e692f-f26c-4a28-8e24-cdb4983494d1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/LED_COL9] on In2.Cu, length 0.1570 mm",
+                    "pos": {
+                        "x": 47.6631,
+                        "y": 141.5017
+                    },
+                    "uuid": "1536b563-ced3-4a36-8d82-495f50fbbfaf"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL9] of SW_R5C9 on B.Cu",
+                    "pos": {
+                        "x": 193.373093,
+                        "y": 131.580437
+                    },
+                    "uuid": "42a4b6d9-bdc8-43c0-b593-75e87313ef29"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL9] of SW_R5C9 on B.Cu",
+                    "pos": {
+                        "x": 193.373093,
+                        "y": 131.580437
+                    },
+                    "uuid": "42a4b6d9-bdc8-43c0-b593-75e87313ef29"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL9] of SW_R3C9 on B.Cu",
+                    "pos": {
+                        "x": 199.336846,
+                        "y": 104.325795
+                    },
+                    "uuid": "04649595-dba9-4e02-9c5b-09ef628a7f90"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL9] of SW_R2C9 on B.Cu",
+                    "pos": {
+                        "x": 195.376128,
+                        "y": 85.692083
+                    },
+                    "uuid": "588de3f0-00aa-4428-85d4-627b537c9ef3"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL9] of SW_R1C9 on B.Cu",
+                    "pos": {
+                        "x": 191.41541,
+                        "y": 67.058371
+                    },
+                    "uuid": "54c81ce1-3973-4d2c-8e18-6b1c5f354e4c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL9] of SW_R3C9 on B.Cu",
+                    "pos": {
+                        "x": 199.336846,
+                        "y": 104.325795
+                    },
+                    "uuid": "04649595-dba9-4e02-9c5b-09ef628a7f90"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL9] of SW_R2C9 on B.Cu",
+                    "pos": {
+                        "x": 195.376128,
+                        "y": 85.692083
+                    },
+                    "uuid": "588de3f0-00aa-4428-85d4-627b537c9ef3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW2_LINK_8] of SW_R2C9 on B.Cu",
+                    "pos": {
+                        "x": 212.066789,
+                        "y": 78.361714
+                    },
+                    "uuid": "dc17952e-c586-43e2-ba6a-64806e36e569"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW2_LINK_8] of SW_R2C10 on B.Cu",
+                    "pos": {
+                        "x": 213.968161,
+                        "y": 75.523116
+                    },
+                    "uuid": "342585cf-c6e4-44f8-a8ba-fc2c0b7232af"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 9 [/Switches/COL9_LINK_2] of SW_R2C9 on B.Cu",
+                    "pos": {
+                        "x": 201.980057,
+                        "y": 73.49757
+                    },
+                    "uuid": "ac1b0401-e691-4b62-856e-258a794baea7"
+                },
+                {
+                    "description": "Pad 1 [/Switches/COL9_LINK_2] of SW_R3C9 on B.Cu",
+                    "pos": {
+                        "x": 210.972498,
+                        "y": 109.310536
+                    },
+                    "uuid": "274d514a-1262-418b-b07d-69008576bced"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/Switches/COL3_LINK_1] of SW_R2C3 on B.Cu",
+                    "pos": {
+                        "x": 53.053366,
+                        "y": 82.82607899999999
+                    },
+                    "uuid": "0579a0c7-caf4-4e27-a241-819a9932fa3a"
+                },
+                {
+                    "description": "Pad 9 [/Switches/COL3_LINK_1] of SW_R1C3 on B.Cu",
+                    "pos": {
+                        "x": 59.404808,
+                        "y": 46.451751
+                    },
+                    "uuid": "560bd5d9-6634-4bed-8127-c7b7a6f13b02"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW2_LINK_2] of SW_R2C2 on B.Cu",
+                    "pos": {
+                        "x": 22.835296,
+                        "y": 77.596612
+                    },
+                    "uuid": "53719dc7-48a9-4afb-b2dd-f7e580a25267"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW2_LINK_2] of SW_R2C3 on B.Cu",
+                    "pos": {
+                        "x": 61.141806,
+                        "y": 80.870016
+                    },
+                    "uuid": "8811c634-ce75-4bf8-9631-dddc3a464f11"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW2_LINK_3] of SW_R2C3 on B.Cu",
+                    "pos": {
+                        "x": 43.681871,
+                        "y": 77.158792
+                    },
+                    "uuid": "c55aeea8-7e27-4bac-bc0e-d995388e8f96"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW2_LINK_3] of SW_R2C4 on B.Cu",
+                    "pos": {
+                        "x": 81.493292,
+                        "y": 82.761409
+                    },
+                    "uuid": "3c66be4e-d117-4067-b2ce-98d1790df8d1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/LED_COL3] on In1.Cu, length 2.1097 mm",
+                    "pos": {
+                        "x": 39.4,
+                        "y": 128.8903
+                    },
+                    "uuid": "38ee5ba1-bfb2-4ed1-aa40-5ea718b3d904"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL3] of SW_R3C3 on B.Cu",
+                    "pos": {
+                        "x": 40.490428,
+                        "y": 92.173357
+                    },
+                    "uuid": "1a983d09-8b9d-4717-b5d0-1a3c9ac7a05c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL3] of SW_R2C3 on B.Cu",
+                    "pos": {
+                        "x": 44.451145,
+                        "y": 73.539646
+                    },
+                    "uuid": "cec7627c-201a-4530-9206-4fde9c58c694"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL3] of SW_R3C3 on B.Cu",
+                    "pos": {
+                        "x": 40.490428,
+                        "y": 92.173357
+                    },
+                    "uuid": "1a983d09-8b9d-4717-b5d0-1a3c9ac7a05c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL3] of SW_R1C3 on B.Cu",
+                    "pos": {
+                        "x": 48.411863,
+                        "y": 54.905934
+                    },
+                    "uuid": "4a79812d-2e63-499c-9b76-1cc04bb915a6"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL3] of SW_R2C3 on B.Cu",
+                    "pos": {
+                        "x": 44.451145,
+                        "y": 73.539646
+                    },
+                    "uuid": "cec7627c-201a-4530-9206-4fde9c58c694"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW2_LINK_3] of SW_R2C3 on B.Cu",
+                    "pos": {
+                        "x": 62.680353,
+                        "y": 73.631723
+                    },
+                    "uuid": "720f26f0-e365-443f-a969-2a66d4f5f6b0"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW2_LINK_3] of SW_R2C4 on B.Cu",
+                    "pos": {
+                        "x": 65.571904,
+                        "y": 71.811893
+                    },
+                    "uuid": "d0a5efdd-a40a-438f-8cb7-238742091921"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW2_LINK_2] of SW_R2C2 on B.Cu",
+                    "pos": {
+                        "x": 41.833778,
+                        "y": 74.069543
+                    },
+                    "uuid": "9b84571a-29c1-401f-ba85-96bb3e97b4b0"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW2_LINK_2] of SW_R2C3 on B.Cu",
+                    "pos": {
+                        "x": 45.220418,
+                        "y": 69.9205
+                    },
+                    "uuid": "f6b241dc-69e4-4852-aa5e-965ebcda0f0b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/Switches/COL3_LINK_2] of SW_R3C3 on B.Cu",
+                    "pos": {
+                        "x": 49.092649,
+                        "y": 101.45979
+                    },
+                    "uuid": "b0d5ce31-eb66-44d9-80f9-2fb3e488c129"
+                },
+                {
+                    "description": "Pad 9 [/Switches/COL3_LINK_2] of SW_R2C3 on B.Cu",
+                    "pos": {
+                        "x": 55.44409,
+                        "y": 65.085463
+                    },
+                    "uuid": "777f8c32-2474-4f42-aa7d-c174d0fef670"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/Switches/COL6_LINK_1] of SW_R2C6 on B.Cu",
+                    "pos": {
+                        "x": 112.127465,
+                        "y": 97.817114
+                    },
+                    "uuid": "16b15204-82dc-415c-84d1-dc4f0a41e9a6"
+                },
+                {
+                    "description": "Pad 9 [/Switches/COL6_LINK_1] of SW_R1C6 on B.Cu",
+                    "pos": {
+                        "x": 118.478907,
+                        "y": 61.442787
+                    },
+                    "uuid": "3a4d3f47-b996-4998-8805-784375715579"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW2_LINK_5] of SW_R2C5 on B.Cu",
+                    "pos": {
+                        "x": 83.394664,
+                        "y": 85.600006
+                    },
+                    "uuid": "98c14f64-5934-4c4e-a620-5b3fbd4b0332"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW2_LINK_5] of SW_R2C6 on B.Cu",
+                    "pos": {
+                        "x": 120.215905,
+                        "y": 95.861051
+                    },
+                    "uuid": "163c006d-83c7-4ab9-b0b8-c784dea4517c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/LED_COL6] on In2.Cu, length 3.9557 mm",
+                    "pos": {
+                        "x": 43.55,
+                        "y": 140.15
+                    },
+                    "uuid": "e04154fc-5adc-4ba5-9d6a-8bedf5b9337a"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL6] of SW_R3C6 on B.Cu",
+                    "pos": {
+                        "x": 99.564527,
+                        "y": 107.164393
+                    },
+                    "uuid": "09ae4d80-98d3-4787-92dc-3f473fd75a4f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL6] of SW_R3C6 on B.Cu",
+                    "pos": {
+                        "x": 99.564527,
+                        "y": 107.164393
+                    },
+                    "uuid": "09ae4d80-98d3-4787-92dc-3f473fd75a4f"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL6] of SW_R2C6 on B.Cu",
+                    "pos": {
+                        "x": 103.525244,
+                        "y": 88.530681
+                    },
+                    "uuid": "c71af4a1-2f39-4c28-83c9-5d96b8727328"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL6] of SW_R2C6 on B.Cu",
+                    "pos": {
+                        "x": 103.525244,
+                        "y": 88.530681
+                    },
+                    "uuid": "c71af4a1-2f39-4c28-83c9-5d96b8727328"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL6] of SW_R1C6 on B.Cu",
+                    "pos": {
+                        "x": 107.485962,
+                        "y": 69.89697
+                    },
+                    "uuid": "68ba1a38-0b92-43d5-ae50-a0b31a099b8c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL6] of SW_R5C6 on B.Cu",
+                    "pos": {
+                        "x": 114.554732,
+                        "y": 141.530567
+                    },
+                    "uuid": "41646c5e-995d-44f6-a2f7-dd088115b490"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL6] of SW_R3C6 on B.Cu",
+                    "pos": {
+                        "x": 99.564527,
+                        "y": 107.164393
+                    },
+                    "uuid": "09ae4d80-98d3-4787-92dc-3f473fd75a4f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW2_LINK_5] of SW_R2C5 on B.Cu",
+                    "pos": {
+                        "x": 102.393146,
+                        "y": 82.072937
+                    },
+                    "uuid": "9abed6f0-cec6-4007-aac6-0a48f0133b53"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW2_LINK_5] of SW_R2C6 on B.Cu",
+                    "pos": {
+                        "x": 104.294517,
+                        "y": 84.911535
+                    },
+                    "uuid": "ed8a0618-afd3-420c-b6d5-6730555f7cb1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/Switches/COL6_LINK_2] of SW_R3C6 on B.Cu",
+                    "pos": {
+                        "x": 108.166748,
+                        "y": 116.450826
+                    },
+                    "uuid": "5fcf16d0-496e-40c0-992e-8f21a6367618"
+                },
+                {
+                    "description": "Pad 9 [/Switches/COL6_LINK_2] of SW_R2C6 on B.Cu",
+                    "pos": {
+                        "x": 114.518189,
+                        "y": 80.076498
+                    },
+                    "uuid": "15e67300-9e4c-47c3-b14d-df5dd12c9383"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW3_LINK_6] of SW_R3C6 on B.Cu",
+                    "pos": {
+                        "x": 98.795253,
+                        "y": 110.783539
+                    },
+                    "uuid": "acdf9334-a07a-46fd-b6cf-d7986e04c6d7"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW3_LINK_6] of SW_R3C8 on B.Cu",
+                    "pos": {
+                        "x": 198.204747,
+                        "y": 110.783539
+                    },
+                    "uuid": "c55a4102-bf5d-4c5f-b5e8-ff71cec24975"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW3_LINK_7] of SW_R3C8 on B.Cu",
+                    "pos": {
+                        "x": 180.744812,
+                        "y": 114.494763
+                    },
+                    "uuid": "5569aa02-92d7-48ed-8d62-d1b2d58a25fc"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW3_LINK_7] of SW_R3C9 on B.Cu",
+                    "pos": {
+                        "x": 217.566054,
+                        "y": 104.233718
+                    },
+                    "uuid": "6f4627d1-b7ac-413f-990f-fa780a66e043"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW3_LINK_7] of SW_R3C8 on B.Cu",
+                    "pos": {
+                        "x": 196.6662,
+                        "y": 103.545247
+                    },
+                    "uuid": "ef9fcafe-2037-466e-aa77-bd7bed7e282b"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW3_LINK_7] of SW_R3C9 on B.Cu",
+                    "pos": {
+                        "x": 198.567572,
+                        "y": 100.706649
+                    },
+                    "uuid": "b364fdf0-f236-4548-8ea0-9c64aab78d32"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW3_LINK_6] of SW_R3C6 on B.Cu",
+                    "pos": {
+                        "x": 117.793735,
+                        "y": 107.25647
+                    },
+                    "uuid": "d7193a00-bc08-4775-a890-0d1bee85d397"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW3_LINK_6] of SW_R3C8 on B.Cu",
+                    "pos": {
+                        "x": 179.206265,
+                        "y": 107.25647
+                    },
+                    "uuid": "f99b4a04-e55d-4198-9cc2-639839626537"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW3_LINK_5] of SW_R3C5 on B.Cu",
+                    "pos": {
+                        "x": 79.433946,
+                        "y": 104.233718
+                    },
+                    "uuid": "e2c65a47-9619-4d7e-9324-24b97f6d1f95"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW3_LINK_5] of SW_R3C6 on B.Cu",
+                    "pos": {
+                        "x": 116.255188,
+                        "y": 114.494763
+                    },
+                    "uuid": "16969a31-6b91-4bbc-a909-8c48d399da73"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW3_LINK_5] of SW_R3C5 on B.Cu",
+                    "pos": {
+                        "x": 98.432428,
+                        "y": 100.706649
+                    },
+                    "uuid": "2e3e5ff6-241f-45a4-90cd-214c8d29ae82"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW3_LINK_5] of SW_R3C6 on B.Cu",
+                    "pos": {
+                        "x": 100.3338,
+                        "y": 103.545247
+                    },
+                    "uuid": "5791141c-c9fa-40a9-aaca-a62bc1b8b65f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 9 [/Switches/COL6_LINK_3] of SW_R3C6 on B.Cu",
+                    "pos": {
+                        "x": 110.557472,
+                        "y": 98.71021
+                    },
+                    "uuid": "3b29ce32-dc68-4541-aa39-e88b10449e2b"
+                },
+                {
+                    "description": "Pad 1 [/Switches/COL6_LINK_3] of SW_R5C6 on B.Cu",
+                    "pos": {
+                        "x": 126.528575,
+                        "y": 137.424093
+                    },
+                    "uuid": "58572685-a611-47d4-91a5-d3c68b39a063"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/COL11] on In2.Cu, length 0.5518 mm",
+                    "pos": {
+                        "x": 32.7543,
+                        "y": 144.5249
+                    },
+                    "uuid": "7629b5a6-ad21-4080-8f35-0f277127548b"
+                },
+                {
+                    "description": "Pad 1 [/COL11] of SW_R1C11 on B.Cu",
+                    "pos": {
+                        "x": 242.763855,
+                        "y": 63.601898
+                    },
+                    "uuid": "46870fc5-7922-4887-b7f4-427018207c19"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW1_LINK_9] of SW_R1C10 on B.Cu",
+                    "pos": {
+                        "x": 211.54599,
+                        "y": 64.127697
+                    },
+                    "uuid": "0210b1b6-592b-4396-868f-783b225e9137"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW1_LINK_9] of SW_R1C11 on B.Cu",
+                    "pos": {
+                        "x": 249.357411,
+                        "y": 58.52508
+                    },
+                    "uuid": "0ad497b5-a2ce-4c1a-a707-935e9122be84"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW1_LINK_10] of SW_R1C11 on B.Cu",
+                    "pos": {
+                        "x": 231.897476,
+                        "y": 62.236304
+                    },
+                    "uuid": "97458f07-6db6-41f3-b940-ed9266384d55"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW1_LINK_10] of SW_R1C12 on B.Cu",
+                    "pos": {
+                        "x": 270.203987,
+                        "y": 58.9629
+                    },
+                    "uuid": "ade129f8-0678-40f4-a894-1e758320b76d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/LED_COL11] on In2.Cu, length 1.6419 mm",
+                    "pos": {
+                        "x": 41.889228,
+                        "y": 141.494127
+                    },
+                    "uuid": "ade6d6ec-2266-4f5f-8b72-8afc64fce03f"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL11] of SW_R3C11 on B.Cu",
+                    "pos": {
+                        "x": 239.049638,
+                        "y": 95.88458
+                    },
+                    "uuid": "0054c606-bd91-4481-8ef4-df82a2218e88"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL11] of SW_R2C11 on B.Cu",
+                    "pos": {
+                        "x": 235.088921,
+                        "y": 77.250869
+                    },
+                    "uuid": "6824f89e-2f1d-49c8-ac49-411484ac4f1e"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL11] of SW_R1C11 on B.Cu",
+                    "pos": {
+                        "x": 231.128203,
+                        "y": 58.617157
+                    },
+                    "uuid": "1ef311cc-2e94-4709-b800-4368d7b94aeb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL11] of SW_R3C11 on B.Cu",
+                    "pos": {
+                        "x": 239.049638,
+                        "y": 95.88458
+                    },
+                    "uuid": "0054c606-bd91-4481-8ef4-df82a2218e88"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL11] of SW_R2C11 on B.Cu",
+                    "pos": {
+                        "x": 235.088921,
+                        "y": 77.250869
+                    },
+                    "uuid": "6824f89e-2f1d-49c8-ac49-411484ac4f1e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW1_LINK_10] of SW_R1C11 on B.Cu",
+                    "pos": {
+                        "x": 247.818864,
+                        "y": 51.286788
+                    },
+                    "uuid": "a5349c2d-a8d3-4a02-bcd2-26e497109215"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW1_LINK_10] of SW_R1C12 on B.Cu",
+                    "pos": {
+                        "x": 251.205505,
+                        "y": 55.435831
+                    },
+                    "uuid": "84cf065a-9483-40d6-aef0-8c266c59f52b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW1_LINK_9] of SW_R1C10 on B.Cu",
+                    "pos": {
+                        "x": 227.467378,
+                        "y": 53.178181
+                    },
+                    "uuid": "f1fb691b-13e3-42d4-9f27-8069d7cc2832"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW1_LINK_9] of SW_R1C11 on B.Cu",
+                    "pos": {
+                        "x": 230.358929,
+                        "y": 54.998011
+                    },
+                    "uuid": "41c96839-0c08-4a63-afcc-59530291e805"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 9 [/Switches/COL11_LINK_1] of SW_R1C11 on B.Cu",
+                    "pos": {
+                        "x": 237.732132,
+                        "y": 46.422644
+                    },
+                    "uuid": "bfa6feaf-dc02-45fc-af4e-872e0ffc8b03"
+                },
+                {
+                    "description": "Pad 1 [/Switches/COL11_LINK_1] of SW_R2C11 on B.Cu",
+                    "pos": {
+                        "x": 246.724573,
+                        "y": 82.23561
+                    },
+                    "uuid": "22e1379f-45a9-4639-b426-c3a728bff780"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/Switches/COL5_LINK_1] of SW_R2C5 on B.Cu",
+                    "pos": {
+                        "x": 92.766159,
+                        "y": 91.267293
+                    },
+                    "uuid": "1bdd6ecb-2994-4e70-a4e0-d5eab4684b13"
+                },
+                {
+                    "description": "Pad 9 [/Switches/COL5_LINK_1] of SW_R1C5 on B.Cu",
+                    "pos": {
+                        "x": 99.117601,
+                        "y": 54.892965
+                    },
+                    "uuid": "36e36589-b830-41fd-a077-2d93b1eab03f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW2_LINK_4] of SW_R2C4 on B.Cu",
+                    "pos": {
+                        "x": 64.033357,
+                        "y": 79.050185
+                    },
+                    "uuid": "48653572-c57e-4ae0-801c-f583766960c1"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW2_LINK_4] of SW_R2C5 on B.Cu",
+                    "pos": {
+                        "x": 100.854599,
+                        "y": 89.31123
+                    },
+                    "uuid": "e50aaee8-a004-4856-8034-c6bda03d664e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL5] of SW_R2C5 on B.Cu",
+                    "pos": {
+                        "x": 84.163938,
+                        "y": 81.98086
+                    },
+                    "uuid": "0a2fe4dc-8000-4320-81a3-3d180007887e"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL5] of SW_R3C5 on B.Cu",
+                    "pos": {
+                        "x": 80.20322,
+                        "y": 100.614572
+                    },
+                    "uuid": "409c9104-5457-46c1-8a58-ad92ceddcd2a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL5] of SW_R5C5 on B.Cu",
+                    "pos": {
+                        "x": 87.312489,
+                        "y": 124.337424
+                    },
+                    "uuid": "e87a9ae4-5cab-480f-9aab-a4e758ff7527"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL5] of SW_R3C5 on B.Cu",
+                    "pos": {
+                        "x": 80.20322,
+                        "y": 100.614572
+                    },
+                    "uuid": "409c9104-5457-46c1-8a58-ad92ceddcd2a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL5] of SW_R5C5 on B.Cu",
+                    "pos": {
+                        "x": 87.312489,
+                        "y": 124.337424
+                    },
+                    "uuid": "e87a9ae4-5cab-480f-9aab-a4e758ff7527"
+                },
+                {
+                    "description": "Pad 17 [/LED_COL5] of U3 on B.Cu",
+                    "pos": {
+                        "x": 42.810229,
+                        "y": 139.5867
+                    },
+                    "uuid": "9eca43fd-4aa5-4f67-9185-49ab5397d962"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL5] of SW_R1C5 on B.Cu",
+                    "pos": {
+                        "x": 88.124656,
+                        "y": 63.347148
+                    },
+                    "uuid": "600ac138-194c-454c-9e48-326c21975d35"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL5] of SW_R2C5 on B.Cu",
+                    "pos": {
+                        "x": 84.163938,
+                        "y": 81.98086
+                    },
+                    "uuid": "0a2fe4dc-8000-4320-81a3-3d180007887e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW2_LINK_4] of SW_R2C4 on B.Cu",
+                    "pos": {
+                        "x": 83.031839,
+                        "y": 75.523116
+                    },
+                    "uuid": "63637183-e8b3-4358-ad68-5d56be0763d8"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW2_LINK_4] of SW_R2C5 on B.Cu",
+                    "pos": {
+                        "x": 84.933211,
+                        "y": 78.361714
+                    },
+                    "uuid": "29502388-08f0-402e-b457-1a99b57c306e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/Switches/COL5_LINK_2] of SW_R3C5 on B.Cu",
+                    "pos": {
+                        "x": 88.805441,
+                        "y": 109.901005
+                    },
+                    "uuid": "bd54c845-8c03-4a10-bf9f-d195ba217fa4"
+                },
+                {
+                    "description": "Pad 9 [/Switches/COL5_LINK_2] of SW_R2C5 on B.Cu",
+                    "pos": {
+                        "x": 95.156883,
+                        "y": 73.526677
+                    },
+                    "uuid": "f4d17b66-563a-4072-ab4a-5443b39051c3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/COL3] on In2.Cu, length 2.3000 mm",
+                    "pos": {
+                        "x": 39.3,
+                        "y": 146.8
+                    },
+                    "uuid": "8090d580-3ec7-4115-b6bd-dd4a76363a80"
+                },
+                {
+                    "description": "Pad 1 [/COL3] of SW_R1C3 on B.Cu",
+                    "pos": {
+                        "x": 57.014084,
+                        "y": 64.192367
+                    },
+                    "uuid": "e514603d-12aa-46da-97ed-25c7fe336374"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW1_LINK_2] of SW_R1C2 on B.Cu",
+                    "pos": {
+                        "x": 26.796013,
+                        "y": 58.9629
+                    },
+                    "uuid": "4bd9d28b-d2a7-4fcb-be53-41528f3f87a0"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW1_LINK_2] of SW_R1C3 on B.Cu",
+                    "pos": {
+                        "x": 65.102524,
+                        "y": 62.236304
+                    },
+                    "uuid": "8a0e0bf3-a9d5-43b5-ab6e-90b3d6c0a2e3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW1_LINK_3] of SW_R1C3 on B.Cu",
+                    "pos": {
+                        "x": 47.642589,
+                        "y": 58.52508
+                    },
+                    "uuid": "f55a90ca-615b-4749-8e38-efff57bb4742"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW1_LINK_3] of SW_R1C4 on B.Cu",
+                    "pos": {
+                        "x": 85.45401,
+                        "y": 64.127697
+                    },
+                    "uuid": "d3edb22c-e00e-484a-acf1-5454773c3f30"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW1_LINK_3] of SW_R1C3 on B.Cu",
+                    "pos": {
+                        "x": 66.641071,
+                        "y": 54.998011
+                    },
+                    "uuid": "ff35bc28-7f02-4914-90aa-b1d90d624e15"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW1_LINK_3] of SW_R1C4 on B.Cu",
+                    "pos": {
+                        "x": 69.532622,
+                        "y": 53.178181
+                    },
+                    "uuid": "33329a46-7dc9-4d03-80d3-2f903f8073be"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW1_LINK_2] of SW_R1C2 on B.Cu",
+                    "pos": {
+                        "x": 45.794495,
+                        "y": 55.435831
+                    },
+                    "uuid": "ff703b43-b10f-44dc-a9bf-01211e905ddb"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW1_LINK_2] of SW_R1C3 on B.Cu",
+                    "pos": {
+                        "x": 49.181136,
+                        "y": 51.286788
+                    },
+                    "uuid": "fdd45283-2dd0-4cc8-9180-ae955b23cdc3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/COL12] of SW_R1C12 on B.Cu",
+                    "pos": {
+                        "x": 263.610431,
+                        "y": 64.039718
+                    },
+                    "uuid": "29669ff1-c1f6-4943-840c-54ee2073ad9a"
+                },
+                {
+                    "description": "Track [/COL12] on In2.Cu, length 4.0384 mm",
+                    "pos": {
+                        "x": 37.4333,
+                        "y": 127.4442
+                    },
+                    "uuid": "83a62c38-710f-496a-92da-8e684aa51495"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/LED_COL12] on In2.Cu, length 1.2824 mm",
+                    "pos": {
+                        "x": 41.35,
+                        "y": 142.1
+                    },
+                    "uuid": "e4b2e3e7-ed94-499d-b099-c46eff911fb7"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL12] of SW_R3C12 on B.Cu",
+                    "pos": {
+                        "x": 259.896214,
+                        "y": 96.322401
+                    },
+                    "uuid": "4a4c47d1-81c5-45e2-95af-c8c4ef52a27a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL12] of SW_R1C12 on B.Cu",
+                    "pos": {
+                        "x": 251.974779,
+                        "y": 59.054977
+                    },
+                    "uuid": "41ff00be-d05f-45ed-8337-9fc526f344fd"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL12] of SW_R2C12 on B.Cu",
+                    "pos": {
+                        "x": 255.935496,
+                        "y": 77.688689
+                    },
+                    "uuid": "d11d570c-52a8-49d8-b901-60abc42474d1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL12] of SW_R2C12 on B.Cu",
+                    "pos": {
+                        "x": 255.935496,
+                        "y": 77.688689
+                    },
+                    "uuid": "d11d570c-52a8-49d8-b901-60abc42474d1"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL12] of SW_R3C12 on B.Cu",
+                    "pos": {
+                        "x": 259.896214,
+                        "y": 96.322401
+                    },
+                    "uuid": "4a4c47d1-81c5-45e2-95af-c8c4ef52a27a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 9 [/Switches/COL12_LINK_1] of SW_R1C12 on B.Cu",
+                    "pos": {
+                        "x": 258.578708,
+                        "y": 46.860464
+                    },
+                    "uuid": "4da5003e-e024-4f8d-bce1-9c45b091b88a"
+                },
+                {
+                    "description": "Pad 1 [/Switches/COL12_LINK_1] of SW_R2C12 on B.Cu",
+                    "pos": {
+                        "x": 267.571148,
+                        "y": 82.67343
+                    },
+                    "uuid": "4cf00a5b-c45c-485e-a6e7-4057fdf88460"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 9 [/Switches/COL10_LINK_2] of SW_R2C10 on B.Cu",
+                    "pos": {
+                        "x": 221.341364,
+                        "y": 66.947749
+                    },
+                    "uuid": "06b14a09-9a57-4eeb-899c-cf42614ea64a"
+                },
+                {
+                    "description": "Pad 1 [/Switches/COL10_LINK_2] of SW_R3C10 on B.Cu",
+                    "pos": {
+                        "x": 230.333804,
+                        "y": 102.760715
+                    },
+                    "uuid": "51da61fd-f625-4fb2-8908-cb142e6974e1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW3_LINK_8] of SW_R3C9 on B.Cu",
+                    "pos": {
+                        "x": 200.106119,
+                        "y": 107.944942
+                    },
+                    "uuid": "c08b7228-08a7-49e4-8c15-5bc69546784a"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW3_LINK_8] of SW_R3C10 on B.Cu",
+                    "pos": {
+                        "x": 236.92736,
+                        "y": 97.683897
+                    },
+                    "uuid": "b729f568-10f8-414c-bc5b-d34d1996f1db"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW3_LINK_9] of SW_R3C10 on B.Cu",
+                    "pos": {
+                        "x": 219.467425,
+                        "y": 101.395121
+                    },
+                    "uuid": "b7ae5779-5fce-4e17-b220-405c76fe95bd"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW3_LINK_9] of SW_R3C11 on B.Cu",
+                    "pos": {
+                        "x": 257.278846,
+                        "y": 95.792503
+                    },
+                    "uuid": "39d9e503-73e2-432b-8fda-fd9bbefc6b67"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/LED_COL10] on In2.Cu, length 0.5344 mm",
+                    "pos": {
+                        "x": 44.7741,
+                        "y": 141.5738
+                    },
+                    "uuid": "20a51d45-f213-4c17-a3d3-4fa2219cca30"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL10] of SW_R5C10 on B.Cu",
+                    "pos": {
+                        "x": 213.720851,
+                        "y": 123.178417
+                    },
+                    "uuid": "a47c980c-d3a0-4de9-8066-d8d3d7309bec"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL10] of SW_R5C10 on B.Cu",
+                    "pos": {
+                        "x": 213.720851,
+                        "y": 123.178417
+                    },
+                    "uuid": "a47c980c-d3a0-4de9-8066-d8d3d7309bec"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL10] of SW_R3C10 on B.Cu",
+                    "pos": {
+                        "x": 218.698152,
+                        "y": 97.775974
+                    },
+                    "uuid": "055a0c48-2857-4c10-9660-b1a9465627d4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL10] of SW_R2C10 on B.Cu",
+                    "pos": {
+                        "x": 214.737435,
+                        "y": 79.142262
+                    },
+                    "uuid": "7ddd71c7-9821-4cf2-8ed1-42815bfc1752"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL10] of SW_R1C10 on B.Cu",
+                    "pos": {
+                        "x": 210.776717,
+                        "y": 60.50855
+                    },
+                    "uuid": "cdebedd7-716b-40c9-a36d-24ba1aa7b56c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL10] of SW_R3C10 on B.Cu",
+                    "pos": {
+                        "x": 218.698152,
+                        "y": 97.775974
+                    },
+                    "uuid": "055a0c48-2857-4c10-9660-b1a9465627d4"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL10] of SW_R2C10 on B.Cu",
+                    "pos": {
+                        "x": 214.737435,
+                        "y": 79.142262
+                    },
+                    "uuid": "7ddd71c7-9821-4cf2-8ed1-42815bfc1752"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW3_LINK_9] of SW_R3C10 on B.Cu",
+                    "pos": {
+                        "x": 235.388813,
+                        "y": 90.445605
+                    },
+                    "uuid": "27da8747-14ac-4a87-9ef6-8fe47009a63f"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW3_LINK_9] of SW_R3C11 on B.Cu",
+                    "pos": {
+                        "x": 238.280364,
+                        "y": 92.265434
+                    },
+                    "uuid": "5b48c1e3-e7e8-45e7-b334-b734d84538d0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW3_LINK_8] of SW_R3C9 on B.Cu",
+                    "pos": {
+                        "x": 216.027507,
+                        "y": 96.995426
+                    },
+                    "uuid": "d4aa4e84-9985-4621-bb12-a80049b20c2b"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW3_LINK_8] of SW_R3C10 on B.Cu",
+                    "pos": {
+                        "x": 217.928878,
+                        "y": 94.156828
+                    },
+                    "uuid": "17db0a03-6928-4900-a9ae-cb282466ff7a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 9 [/Switches/COL10_LINK_3] of SW_R3C10 on B.Cu",
+                    "pos": {
+                        "x": 225.302081,
+                        "y": 85.581461
+                    },
+                    "uuid": "af7e3026-ed7d-41ef-99f7-4dcf8b8da232"
+                },
+                {
+                    "description": "Pad 1 [/Switches/COL10_LINK_3] of SW_R5C10 on B.Cu",
+                    "pos": {
+                        "x": 225.356503,
+                        "y": 128.163158
+                    },
+                    "uuid": "4e5dbf3d-400e-4610-a556-cbd07d6ce920"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/Switches/COL4_LINK_2] of SW_R3C4 on B.Cu",
+                    "pos": {
+                        "x": 69.444135,
+                        "y": 103.351184
+                    },
+                    "uuid": "d7f5b4ac-e29e-43af-a94c-9b439d0ac18d"
+                },
+                {
+                    "description": "Pad 9 [/Switches/COL4_LINK_2] of SW_R2C4 on B.Cu",
+                    "pos": {
+                        "x": 75.795576,
+                        "y": 66.976856
+                    },
+                    "uuid": "e886c7ee-5121-46a8-9c53-abb3c6ae81df"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW3_LINK_3] of SW_R3C3 on B.Cu",
+                    "pos": {
+                        "x": 39.721154,
+                        "y": 95.792503
+                    },
+                    "uuid": "afff7427-fb30-4c17-bda0-eb9b3b2d49ba"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW3_LINK_3] of SW_R3C4 on B.Cu",
+                    "pos": {
+                        "x": 77.532575,
+                        "y": 101.395121
+                    },
+                    "uuid": "98d428ec-b4ba-4746-8d1d-186c2ad9189d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW3_LINK_4] of SW_R3C4 on B.Cu",
+                    "pos": {
+                        "x": 60.07264,
+                        "y": 97.683897
+                    },
+                    "uuid": "fe5e82f4-b1aa-4839-9a1a-cf42c416aa24"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW3_LINK_4] of SW_R3C5 on B.Cu",
+                    "pos": {
+                        "x": 96.893881,
+                        "y": 107.944942
+                    },
+                    "uuid": "f59d9b93-5c30-4715-971c-185c3e9edcf9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/LED_COL4] on In1.Cu, length 0.4964 mm",
+                    "pos": {
+                        "x": 39.9,
+                        "y": 131.0
+                    },
+                    "uuid": "63a016be-6117-48de-ba5b-d41ba0ea4780"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL4] of SW_R5C4 on B.Cu",
+                    "pos": {
+                        "x": 65.819215,
+                        "y": 119.467194
+                    },
+                    "uuid": "bae97c00-90c3-4ee8-8920-a57bed37d2b2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL4] of SW_R3C4 on B.Cu",
+                    "pos": {
+                        "x": 60.841914,
+                        "y": 94.064751
+                    },
+                    "uuid": "37f5fa8b-ec0e-4681-9e14-7ec59bf948d5"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL4] of SW_R2C4 on B.Cu",
+                    "pos": {
+                        "x": 64.802631,
+                        "y": 75.431039
+                    },
+                    "uuid": "d5b9ed9c-5e6b-4b57-af17-d0adab7231ce"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL4] of SW_R3C4 on B.Cu",
+                    "pos": {
+                        "x": 60.841914,
+                        "y": 94.064751
+                    },
+                    "uuid": "37f5fa8b-ec0e-4681-9e14-7ec59bf948d5"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL4] of SW_R5C4 on B.Cu",
+                    "pos": {
+                        "x": 65.819215,
+                        "y": 119.467194
+                    },
+                    "uuid": "bae97c00-90c3-4ee8-8920-a57bed37d2b2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL4] of SW_R1C4 on B.Cu",
+                    "pos": {
+                        "x": 68.763349,
+                        "y": 56.797327
+                    },
+                    "uuid": "bff908d2-5f51-444a-b07d-56a267ddca87"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL4] of SW_R2C4 on B.Cu",
+                    "pos": {
+                        "x": 64.802631,
+                        "y": 75.431039
+                    },
+                    "uuid": "d5b9ed9c-5e6b-4b57-af17-d0adab7231ce"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW3_LINK_4] of SW_R3C4 on B.Cu",
+                    "pos": {
+                        "x": 79.071122,
+                        "y": 94.156828
+                    },
+                    "uuid": "43c8a9ef-04b2-45b0-95b0-55dac30478b2"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW3_LINK_4] of SW_R3C5 on B.Cu",
+                    "pos": {
+                        "x": 80.972493,
+                        "y": 96.995426
+                    },
+                    "uuid": "504b841e-b2ae-4bf2-884b-3422ffe612b9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW3_LINK_3] of SW_R3C3 on B.Cu",
+                    "pos": {
+                        "x": 58.719636,
+                        "y": 92.265434
+                    },
+                    "uuid": "42701c36-fd73-44b3-b046-c6cc49aee08b"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW3_LINK_3] of SW_R3C4 on B.Cu",
+                    "pos": {
+                        "x": 61.611187,
+                        "y": 90.445605
+                    },
+                    "uuid": "466e9073-b8a5-47b2-94f4-2fa771557f6b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 9 [/Switches/COL4_LINK_3] of SW_R3C4 on B.Cu",
+                    "pos": {
+                        "x": 71.834859,
+                        "y": 85.610568
+                    },
+                    "uuid": "be5552bc-062a-45db-8546-ae0dc146df62"
+                },
+                {
+                    "description": "Pad 1 [/Switches/COL4_LINK_3] of SW_R5C4 on B.Cu",
+                    "pos": {
+                        "x": 74.421436,
+                        "y": 128.753627
+                    },
+                    "uuid": "ca32a8d5-52db-4e26-b262-dc8ef006333d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW2_LINK_10] of SW_R2C11 on B.Cu",
+                    "pos": {
+                        "x": 235.858194,
+                        "y": 80.870016
+                    },
+                    "uuid": "1a2235e5-1feb-489d-aba8-ddef78292a5b"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW2_LINK_10] of SW_R2C12 on B.Cu",
+                    "pos": {
+                        "x": 274.164704,
+                        "y": 77.596612
+                    },
+                    "uuid": "436c37d5-8974-4613-be6e-32238c2386b6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW2_LINK_10] of SW_R2C11 on B.Cu",
+                    "pos": {
+                        "x": 251.779582,
+                        "y": 69.9205
+                    },
+                    "uuid": "dd51c85c-59ca-4652-afd5-f7b6f3ad79f3"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW2_LINK_10] of SW_R2C12 on B.Cu",
+                    "pos": {
+                        "x": 255.166222,
+                        "y": 74.069543
+                    },
+                    "uuid": "17d09b40-4229-49e7-bf84-85ef0a4d54e9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 9 [/Switches/COL12_LINK_2] of SW_R2C12 on B.Cu",
+                    "pos": {
+                        "x": 262.539425,
+                        "y": 65.494176
+                    },
+                    "uuid": "f57c0403-371a-486b-9272-cbe35b8cd7fe"
+                },
+                {
+                    "description": "Pad 1 [/Switches/COL12_LINK_2] of SW_R3C12 on B.Cu",
+                    "pos": {
+                        "x": 271.531866,
+                        "y": 101.307142
+                    },
+                    "uuid": "b69fd5a6-c615-4fd2-891a-c0081e23e107"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 9 [/Switches/COL5_LINK_3] of SW_R3C5 on B.Cu",
+                    "pos": {
+                        "x": 91.196165,
+                        "y": 92.160389
+                    },
+                    "uuid": "8d7eb83d-9d89-414e-82a5-cbd386957cf3"
+                },
+                {
+                    "description": "Pad 1 [/Switches/COL5_LINK_3] of SW_R5C5 on B.Cu",
+                    "pos": {
+                        "x": 93.807544,
+                        "y": 135.20252
+                    },
+                    "uuid": "58527bef-0b61-49f5-bbd0-cd8dc8cab29b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW5_LINK_1] of SW_R5C4 on B.Cu",
+                    "pos": {
+                        "x": 65.049941,
+                        "y": 123.08634
+                    },
+                    "uuid": "43e49342-78c7-45f8-a497-c18156e31f50"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW5_LINK_1] of SW_R5C5 on B.Cu",
+                    "pos": {
+                        "x": 102.125669,
+                        "y": 134.962027
+                    },
+                    "uuid": "4a83042a-00fc-4a8b-a486-9db0b6c7d4bb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW5_LINK_2] of SW_R5C5 on B.Cu",
+                    "pos": {
+                        "x": 85.811163,
+                        "y": 127.719143
+                    },
+                    "uuid": "e6ffe1d5-60ff-4a28-9fd3-8afd641ee812"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW5_LINK_2] of SW_R5C6 on B.Cu",
+                    "pos": {
+                        "x": 128.014342,
+                        "y": 129.236202
+                    },
+                    "uuid": "f606120b-0c55-468f-8501-6335c4115b94"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW5_LINK_2] of SW_R5C5 on B.Cu",
+                    "pos": {
+                        "x": 105.128321,
+                        "y": 128.19859
+                    },
+                    "uuid": "68d6833e-e953-4ea0-adb7-affec143a859"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW5_LINK_2] of SW_R5C6 on B.Cu",
+                    "pos": {
+                        "x": 111.556822,
+                        "y": 139.362036
+                    },
+                    "uuid": "5bc7992d-4360-41ac-8807-103958e5e25d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW5_LINK_1] of SW_R5C4 on B.Cu",
+                    "pos": {
+                        "x": 84.048423,
+                        "y": 119.559271
+                    },
+                    "uuid": "7c62d0e7-cdd8-43d2-b403-d314cc32c9f5"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW5_LINK_1] of SW_R5C5 on B.Cu",
+                    "pos": {
+                        "x": 88.813815,
+                        "y": 120.955706
+                    },
+                    "uuid": "a46cc19f-1e5e-4393-bf2d-eccc24eaf57c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW5_LINK_5] of SW_R5C9 on B.Cu",
+                    "pos": {
+                        "x": 194.874479,
+                        "y": 134.962131
+                    },
+                    "uuid": "1525feac-5ddc-4da7-b2cb-fcd28ea3a5ce"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW5_LINK_5] of SW_R5C10 on B.Cu",
+                    "pos": {
+                        "x": 231.950059,
+                        "y": 123.08634
+                    },
+                    "uuid": "ec1807d3-c674-4766-a00f-e4b8908fd2bc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW5_LINK_5] of SW_R5C9 on B.Cu",
+                    "pos": {
+                        "x": 208.186089,
+                        "y": 120.955578
+                    },
+                    "uuid": "fc034957-3f72-464c-a2f6-2d4590e3aa99"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW5_LINK_5] of SW_R5C10 on B.Cu",
+                    "pos": {
+                        "x": 212.951577,
+                        "y": 119.559271
+                    },
+                    "uuid": "d1f48e4c-4e46-4749-a338-f0217c93e79e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/COL9] of SW_R1C9 on B.Cu",
+                    "pos": {
+                        "x": 203.051062,
+                        "y": 72.043112
+                    },
+                    "uuid": "caea1087-710d-4d47-8c9a-a2491bd92cbc"
+                },
+                {
+                    "description": "Track [/COL9] on In2.Cu, length 0.5975 mm",
+                    "pos": {
+                        "x": 16.7,
+                        "y": 134.2
+                    },
+                    "uuid": "44023777-1e76-437a-8a59-e8bd5f9010b4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW1_LINK_7] of SW_R1C8 on B.Cu",
+                    "pos": {
+                        "x": 172.823377,
+                        "y": 77.22734
+                    },
+                    "uuid": "6fcfcb1c-cff3-42eb-a38a-b7e4a0c77733"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW1_LINK_7] of SW_R1C9 on B.Cu",
+                    "pos": {
+                        "x": 209.644618,
+                        "y": 66.966294
+                    },
+                    "uuid": "5f1d1a70-80b8-4277-8398-00b8714531ac"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW1_LINK_8] of SW_R1C9 on B.Cu",
+                    "pos": {
+                        "x": 192.184683,
+                        "y": 70.677518
+                    },
+                    "uuid": "6acd0344-19b5-42a9-bda9-6a6f8af1f860"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW1_LINK_8] of SW_R1C10 on B.Cu",
+                    "pos": {
+                        "x": 229.005925,
+                        "y": 60.416473
+                    },
+                    "uuid": "439180d5-48e2-4954-8cb6-43559a5d73be"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW1_LINK_8] of SW_R1C9 on B.Cu",
+                    "pos": {
+                        "x": 208.106071,
+                        "y": 59.728002
+                    },
+                    "uuid": "54571fad-e290-4730-a1d2-bdc4334319ca"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW1_LINK_8] of SW_R1C10 on B.Cu",
+                    "pos": {
+                        "x": 210.007443,
+                        "y": 56.889404
+                    },
+                    "uuid": "05651eb6-53cc-4365-a1d8-27548fbe6f9a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW1_LINK_7] of SW_R1C8 on B.Cu",
+                    "pos": {
+                        "x": 188.744765,
+                        "y": 66.277824
+                    },
+                    "uuid": "e727e41b-e272-4439-8b28-146195e7ed18"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW1_LINK_7] of SW_R1C9 on B.Cu",
+                    "pos": {
+                        "x": 190.646136,
+                        "y": 63.439225
+                    },
+                    "uuid": "fd6203fd-d224-4002-a30c-a5a3fb8c483c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/COL8] of SW_R1C8 on B.Cu",
+                    "pos": {
+                        "x": 183.689756,
+                        "y": 78.592934
+                    },
+                    "uuid": "fd093171-d522-42d2-9d05-b676b1a33cc0"
+                },
+                {
+                    "description": "Track [/COL8] on F.Cu, length 3.8184 mm",
+                    "pos": {
+                        "x": 26.8,
+                        "y": 139.85
+                    },
+                    "uuid": "5bc690a1-ce7c-4563-bf98-9578c303eaec"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW1_LINK_6] of SW_R1C6 on B.Cu",
+                    "pos": {
+                        "x": 106.716688,
+                        "y": 73.516116
+                    },
+                    "uuid": "34d3c94e-b6db-4783-813c-c2fc09729a7d"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW1_LINK_6] of SW_R1C8 on B.Cu",
+                    "pos": {
+                        "x": 190.283312,
+                        "y": 73.516116
+                    },
+                    "uuid": "27e59dde-16c0-463e-b7f7-c56841439d15"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW1_LINK_6] of SW_R1C6 on B.Cu",
+                    "pos": {
+                        "x": 125.71517,
+                        "y": 69.989047
+                    },
+                    "uuid": "316954d6-5223-4c5b-aa53-f20d1b5ebdba"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW1_LINK_6] of SW_R1C8 on B.Cu",
+                    "pos": {
+                        "x": 171.28483,
+                        "y": 69.989047
+                    },
+                    "uuid": "ef512801-3990-4533-9d05-4bf7d27e6fd9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW2_LINK_9] of SW_R2C10 on B.Cu",
+                    "pos": {
+                        "x": 215.506708,
+                        "y": 82.761409
+                    },
+                    "uuid": "65a7f716-51ae-4b4d-ba6e-5bfd429e9487"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW2_LINK_9] of SW_R2C11 on B.Cu",
+                    "pos": {
+                        "x": 253.318129,
+                        "y": 77.158792
+                    },
+                    "uuid": "61884ff5-6bfa-4561-85eb-3f36ccaf24e4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW2_LINK_9] of SW_R2C10 on B.Cu",
+                    "pos": {
+                        "x": 231.428096,
+                        "y": 71.811893
+                    },
+                    "uuid": "723ea60c-6f91-48c8-b80b-9e87084b0ffe"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW2_LINK_9] of SW_R2C11 on B.Cu",
+                    "pos": {
+                        "x": 234.319647,
+                        "y": 73.631723
+                    },
+                    "uuid": "df7a4f83-8b2b-4329-9641-82f97cb3e143"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 9 [/Switches/COL11_LINK_2] of SW_R2C11 on B.Cu",
+                    "pos": {
+                        "x": 241.69285,
+                        "y": 65.056356
+                    },
+                    "uuid": "f1419d46-8b6c-43fe-b927-caf2a5f941f7"
+                },
+                {
+                    "description": "Pad 1 [/Switches/COL11_LINK_2] of SW_R3C11 on B.Cu",
+                    "pos": {
+                        "x": 250.68529,
+                        "y": 100.869321
+                    },
+                    "uuid": "34257dab-fe1d-4bad-93a9-cc0d8899d6b0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/Switches/COL2_LINK_1] of SW_R2C2 on B.Cu",
+                    "pos": {
+                        "x": 32.206791,
+                        "y": 83.263899
+                    },
+                    "uuid": "759181e9-88ed-4914-9e9b-454904144b0a"
+                },
+                {
+                    "description": "Pad 9 [/Switches/COL2_LINK_1] of SW_R1C2 on B.Cu",
+                    "pos": {
+                        "x": 38.558232,
+                        "y": 46.889571
+                    },
+                    "uuid": "85ebe4af-fbdb-4d17-a78f-5ca51ce09cef"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL2] of SW_R2C2 on B.Cu",
+                    "pos": {
+                        "x": 23.60457,
+                        "y": 73.977466
+                    },
+                    "uuid": "5298ec65-7844-468f-887c-2072b74bfbec"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL2] of SW_R3C2 on B.Cu",
+                    "pos": {
+                        "x": 19.643852,
+                        "y": 92.611178
+                    },
+                    "uuid": "8aa4e632-4aef-4537-a022-d90e8593a365"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/LED_COL2] of SW_R1C2 on B.Cu",
+                    "pos": {
+                        "x": 27.565287,
+                        "y": 55.343754
+                    },
+                    "uuid": "849173cb-c245-49d9-b048-c37200dc11d3"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL2] of SW_R2C2 on B.Cu",
+                    "pos": {
+                        "x": 23.60457,
+                        "y": 73.977466
+                    },
+                    "uuid": "5298ec65-7844-468f-887c-2072b74bfbec"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/LED_COL2] on In1.Cu, length 4.2000 mm",
+                    "pos": {
+                        "x": 38.9,
+                        "y": 135.2
+                    },
+                    "uuid": "c1c9dae0-d10e-46b4-9c3e-3c30cf3b080c"
+                },
+                {
+                    "description": "Pad 6 [/LED_COL2] of SW_R3C2 on B.Cu",
+                    "pos": {
+                        "x": 19.643852,
+                        "y": 92.611178
+                    },
+                    "uuid": "8aa4e632-4aef-4537-a022-d90e8593a365"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/Switches/COL2_LINK_2] of SW_R3C2 on B.Cu",
+                    "pos": {
+                        "x": 28.246073,
+                        "y": 101.897611
+                    },
+                    "uuid": "2dca2390-e1f9-4d53-9050-18dc5d3f59c3"
+                },
+                {
+                    "description": "Pad 9 [/Switches/COL2_LINK_2] of SW_R2C2 on B.Cu",
+                    "pos": {
+                        "x": 34.597515,
+                        "y": 65.523283
+                    },
+                    "uuid": "0ccf4179-508c-4bac-9827-93b0b2afc49c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/COL6] of SW_R1C6 on B.Cu",
+                    "pos": {
+                        "x": 116.088183,
+                        "y": 79.183403
+                    },
+                    "uuid": "fabc9efc-542b-4aca-9c33-ea35e5639455"
+                },
+                {
+                    "description": "Track [/COL6] on F.Cu, length 2.5470 mm",
+                    "pos": {
+                        "x": 23.499,
+                        "y": 131.899
+                    },
+                    "uuid": "dc801def-fa0f-4156-a555-856f99bc0472"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW1_LINK_5] of SW_R1C5 on B.Cu",
+                    "pos": {
+                        "x": 87.355382,
+                        "y": 66.966294
+                    },
+                    "uuid": "b573b7e4-2c64-4db4-b451-6d3b4b35834a"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW1_LINK_5] of SW_R1C6 on B.Cu",
+                    "pos": {
+                        "x": 124.176623,
+                        "y": 77.22734
+                    },
+                    "uuid": "b7f321c9-a3ce-44d3-ab7d-14a8fba41180"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW1_LINK_5] of SW_R1C5 on B.Cu",
+                    "pos": {
+                        "x": 106.353864,
+                        "y": 63.439225
+                    },
+                    "uuid": "457ea02e-31d9-4853-bb24-c7a8ef0e9cd8"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW1_LINK_5] of SW_R1C6 on B.Cu",
+                    "pos": {
+                        "x": 108.255235,
+                        "y": 66.277824
+                    },
+                    "uuid": "9ae072b7-ffee-459b-88e3-f9714b4f35ea"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 15 [/COL2] of U1 on B.Cu",
+                    "pos": {
+                        "x": 15.4625,
+                        "y": 141.0375
+                    },
+                    "uuid": "ce4c0cd5-b1bf-4bf4-9d6f-5f735928b7e1"
+                },
+                {
+                    "description": "Pad 1 [/COL2] of SW_R1C2 on B.Cu",
+                    "pos": {
+                        "x": 36.167508,
+                        "y": 64.630187
+                    },
+                    "uuid": "82f70cd3-a910-4578-a554-ab3541225ac6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW3_LINK_10] of SW_R3C11 on B.Cu",
+                    "pos": {
+                        "x": 239.818911,
+                        "y": 99.503727
+                    },
+                    "uuid": "88bd0a21-4ae8-4211-9685-c00cdd2f41e5"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW3_LINK_10] of SW_R3C12 on B.Cu",
+                    "pos": {
+                        "x": 278.125422,
+                        "y": 96.230324
+                    },
+                    "uuid": "5f428c1b-e290-443e-9b2c-23203e23b7a8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW3_LINK_10] of SW_R3C11 on B.Cu",
+                    "pos": {
+                        "x": 255.740299,
+                        "y": 88.554211
+                    },
+                    "uuid": "2edd2b09-3a15-4ea5-8f33-0d050ed1182a"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW3_LINK_10] of SW_R3C12 on B.Cu",
+                    "pos": {
+                        "x": 259.12694,
+                        "y": 92.703255
+                    },
+                    "uuid": "80d83d44-2f7d-4fa3-aedd-c78c6804d12d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/COL5] on In1.Cu, length 8.6500 mm",
+                    "pos": {
+                        "x": 23.4,
+                        "y": 149.0
+                    },
+                    "uuid": "04d212db-e546-4293-9389-61c4cedf81a6"
+                },
+                {
+                    "description": "Pad 1 [/COL5] of SW_R1C5 on B.Cu",
+                    "pos": {
+                        "x": 96.726877,
+                        "y": 72.633581
+                    },
+                    "uuid": "4b7819f5-b8cc-45e7-a35f-8f63f58ebcde"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW1_LINK_4] of SW_R1C4 on B.Cu",
+                    "pos": {
+                        "x": 67.994075,
+                        "y": 60.416473
+                    },
+                    "uuid": "23c910ac-fb49-417f-bbb1-7e473ac88b40"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW1_LINK_4] of SW_R1C5 on B.Cu",
+                    "pos": {
+                        "x": 104.815317,
+                        "y": 70.677518
+                    },
+                    "uuid": "3e6ce487-79a9-4fbd-be6d-64288434c466"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW1_LINK_4] of SW_R1C4 on B.Cu",
+                    "pos": {
+                        "x": 86.992557,
+                        "y": 56.889404
+                    },
+                    "uuid": "688a510c-43d1-4557-b8d7-02ba23ada115"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW1_LINK_4] of SW_R1C5 on B.Cu",
+                    "pos": {
+                        "x": 88.893929,
+                        "y": 59.728002
+                    },
+                    "uuid": "bad13b26-0409-4905-98d8-13557d512f13"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 9 [/Switches/COL10_LINK_1] of SW_R1C10 on B.Cu",
+                    "pos": {
+                        "x": 217.380646,
+                        "y": 48.314037
+                    },
+                    "uuid": "f88bbed1-c5f8-4d4e-9cd0-e4ea26a3c2fa"
+                },
+                {
+                    "description": "Pad 1 [/Switches/COL10_LINK_1] of SW_R2C10 on B.Cu",
+                    "pos": {
+                        "x": 226.373087,
+                        "y": 84.127003
+                    },
+                    "uuid": "5040338b-ea59-449b-8fed-c0323f2535c6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/Switches/COL9_LINK_3] of SW_R5C9 on B.Cu",
+                    "pos": {
+                        "x": 205.788286,
+                        "y": 134.050065
+                    },
+                    "uuid": "e7cbc2e9-d352-4af7-be89-0e1212c3b4d7"
+                },
+                {
+                    "description": "Pad 9 [/Switches/COL9_LINK_3] of SW_R3C9 on B.Cu",
+                    "pos": {
+                        "x": 205.940775,
+                        "y": 92.131282
+                    },
+                    "uuid": "e4d04169-1906-4aa5-b51a-4b6dc45faed5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/COL10] on B.Cu, length 1.0504 mm",
+                    "pos": {
+                        "x": 32.425,
+                        "y": 147.3851
+                    },
+                    "uuid": "68a37add-67ab-4507-8129-b36c27a34b84"
+                },
+                {
+                    "description": "Pad 1 [/COL10] of SW_R1C10 on B.Cu",
+                    "pos": {
+                        "x": 222.412369,
+                        "y": 65.493291
+                    },
+                    "uuid": "0af2302e-eaf1-4e41-81af-49998e6052ea"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [/ROW5] of SW_R5C4 on B.Cu",
+                    "pos": {
+                        "x": 82.509876,
+                        "y": 126.797564
+                    },
+                    "uuid": "b07b184a-3450-487a-9794-599a7a55ecc5"
+                },
+                {
+                    "description": "Track [/ROW5] on In2.Cu, length 5.1774 mm",
+                    "pos": {
+                        "x": 37.5084,
+                        "y": 136.4293
+                    },
+                    "uuid": "928df1a6-56e7-4778-b6ce-d77c42d0f016"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/LED_ROW5] on In2.Cu, length 26.4484 mm",
+                    "pos": {
+                        "x": 41.463993,
+                        "y": 133.320786
+                    },
+                    "uuid": "7dc12dea-a47e-49cd-8282-347455b187e1"
+                },
+                {
+                    "description": "Pad 8 [/LED_ROW5] of SW_R5C4 on B.Cu",
+                    "pos": {
+                        "x": 66.588488,
+                        "y": 115.848048
+                    },
+                    "uuid": "a35865ed-cbd8-4f89-bcad-1d6af6474a1d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [/Switches/ROW3_LINK_2] of SW_R3C2 on B.Cu",
+                    "pos": {
+                        "x": 18.874578,
+                        "y": 96.230324
+                    },
+                    "uuid": "cfc28949-e00c-48a9-8e4b-b2acbf3fb195"
+                },
+                {
+                    "description": "Pad 3 [/Switches/ROW3_LINK_2] of SW_R3C3 on B.Cu",
+                    "pos": {
+                        "x": 57.181089,
+                        "y": 99.503727
+                    },
+                    "uuid": "4ceb2199-8000-4f99-90b9-5b29131e03de"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/LEDs/ROW3_LINK_2] of SW_R3C2 on B.Cu",
+                    "pos": {
+                        "x": 37.87306,
+                        "y": 92.703255
+                    },
+                    "uuid": "e97f8f71-950f-4b2e-8dd9-90b4ce0f4567"
+                },
+                {
+                    "description": "Pad 8 [/LEDs/ROW3_LINK_2] of SW_R3C3 on B.Cu",
+                    "pos": {
+                        "x": 41.259701,
+                        "y": 88.554211
+                    },
+                    "uuid": "0d07372a-ec9a-4503-890f-0bc28f1e4fdb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/COL4] on In2.Cu, length 0.9967 mm",
+                    "pos": {
+                        "x": 36.8111,
+                        "y": 146.5298
+                    },
+                    "uuid": "5eecf606-252b-483f-b4df-3becbc6cd0aa"
+                },
+                {
+                    "description": "Pad 1 [/COL4] of SW_R1C4 on B.Cu",
+                    "pos": {
+                        "x": 77.36557,
+                        "y": 66.08376
+                    },
+                    "uuid": "e18f97bd-01a8-4100-8dee-0395deeee151"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/Switches/COL4_LINK_1] of SW_R2C4 on B.Cu",
+                    "pos": {
+                        "x": 73.404852,
+                        "y": 84.717472
+                    },
+                    "uuid": "85f982ae-d111-4c40-8438-bdd5cba8e000"
+                },
+                {
+                    "description": "Pad 9 [/Switches/COL4_LINK_1] of SW_R1C4 on B.Cu",
+                    "pos": {
+                        "x": 79.756294,
+                        "y": 48.343144
+                    },
+                    "uuid": "45591211-4306-485d-ba6e-7fe1752e4b57"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/LED_COL8] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 45.1057,
+                        "y": 140.4919
+                    },
+                    "uuid": "9714b4d0-706e-4e93-85c7-3ebb183c739c"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/LED_COL3] on In1.Cu, length 2.1097 mm",
+                    "pos": {
+                        "x": 39.4,
+                        "y": 128.8903
+                    },
+                    "uuid": "38ee5ba1-bfb2-4ed1-aa40-5ea718b3d904"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/LED_COL6] on In2.Cu, length 3.9557 mm",
+                    "pos": {
+                        "x": 43.55,
+                        "y": 140.15
+                    },
+                    "uuid": "e04154fc-5adc-4ba5-9d6a-8bedf5b9337a"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/ROW3] on B.Cu, length 0.7429 mm",
+                    "pos": {
+                        "x": 27.2059,
+                        "y": 132.9862
+                    },
+                    "uuid": "b56e8784-98a8-42db-8a54-a9d7764134ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/LED_COL1] on In1.Cu, length 3.0000 mm",
+                    "pos": {
+                        "x": 36.7,
+                        "y": 134.0
+                    },
+                    "uuid": "15130a12-dee8-440c-9309-2f78838f695f"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/LED_ROW3] on F.Cu, length 0.0012 mm",
+                    "pos": {
+                        "x": 42.8006,
+                        "y": 131.001
+                    },
+                    "uuid": "e238a966-9448-4719-b9a6-1c50d2ce8fc7"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/COL11] on In2.Cu, length 0.5518 mm",
+                    "pos": {
+                        "x": 32.7543,
+                        "y": 144.5249
+                    },
+                    "uuid": "7629b5a6-ad21-4080-8f35-0f277127548b"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/LED_COL11] on In2.Cu, length 1.6419 mm",
+                    "pos": {
+                        "x": 41.889228,
+                        "y": 141.494127
+                    },
+                    "uuid": "ade6d6ec-2266-4f5f-8b72-8afc64fce03f"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/LED_COL5] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 42.459789,
+                        "y": 139.230033
+                    },
+                    "uuid": "751015ef-b365-4358-a8ca-667fe96265d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/COL3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 67.0131,
+                        "y": 148.0
+                    },
+                    "uuid": "b32b7e3c-2026-4e1f-9c7e-9caa4c379fa8"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/LED_COL13] on In2.Cu, length 1.9423 mm",
+                    "pos": {
+                        "x": 42.5081,
+                        "y": 140.93
+                    },
+                    "uuid": "2e04c657-b5fb-4bd8-b1f2-0c75747c983d"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/COL12] on In2.Cu, length 4.0384 mm",
+                    "pos": {
+                        "x": 37.4333,
+                        "y": 127.4442
+                    },
+                    "uuid": "83a62c38-710f-496a-92da-8e684aa51495"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/LED_COL12] on In2.Cu, length 1.2824 mm",
+                    "pos": {
+                        "x": 41.35,
+                        "y": 142.1
+                    },
+                    "uuid": "e4b2e3e7-ed94-499d-b099-c46eff911fb7"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/LED_COL10] on In2.Cu, length 0.5344 mm",
+                    "pos": {
+                        "x": 44.7741,
+                        "y": 141.5738
+                    },
+                    "uuid": "20a51d45-f213-4c17-a3d3-4fa2219cca30"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/LED_COL4] on In1.Cu, length 0.4964 mm",
+                    "pos": {
+                        "x": 39.9,
+                        "y": 131.0
+                    },
+                    "uuid": "63a016be-6117-48de-ba5b-d41ba0ea4780"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/COL9] on In2.Cu, length 0.5975 mm",
+                    "pos": {
+                        "x": 16.7,
+                        "y": 134.2
+                    },
+                    "uuid": "44023777-1e76-437a-8a59-e8bd5f9010b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/COL8] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 31.6452,
+                        "y": 151.2087
+                    },
+                    "uuid": "af23c173-cb32-4807-9e34-7f45372aa051"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/LED_COL2] on In1.Cu, length 4.2000 mm",
+                    "pos": {
+                        "x": 38.9,
+                        "y": 135.2
+                    },
+                    "uuid": "c1c9dae0-d10e-46b4-9c3e-3c30cf3b080c"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/COL1] on In2.Cu, length 0.9899 mm",
+                    "pos": {
+                        "x": 12.2,
+                        "y": 134.9
+                    },
+                    "uuid": "f06fa454-caf9-4273-938e-41aa65bfcd4f"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/ROW1] on B.Cu, length 10.6000 mm",
+                    "pos": {
+                        "x": 9.0,
+                        "y": 142.0
+                    },
+                    "uuid": "45f7e1b9-1a0a-4a20-8127-815550de8788"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/LED_ROW1] on F.Cu, length 0.2000 mm",
+                    "pos": {
+                        "x": 44.0,
+                        "y": 130.8
+                    },
+                    "uuid": "a54d68e4-34e1-480a-a71c-5f4df58393a8"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/COL6] on In2.Cu, length 0.0228 mm",
+                    "pos": {
+                        "x": 31.7411,
+                        "y": 150.5002
+                    },
+                    "uuid": "443e97aa-285f-4555-879b-8fff18c073ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/COL2] on In1.Cu, length 3.6587 mm",
+                    "pos": {
+                        "x": 7.8831,
+                        "y": 140.032
+                    },
+                    "uuid": "eec94f74-6a70-451b-85bd-0daf45fb4338"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/ROW2] on B.Cu, length 1.6034 mm",
+                    "pos": {
+                        "x": 29.2024,
+                        "y": 132.3851
+                    },
+                    "uuid": "297f8955-df94-439e-b366-881eaa514984"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/LED_ROW2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 40.6,
+                        "y": 130.8
+                    },
+                    "uuid": "5bfc0ad7-0e58-453b-8a26-72b72e17abcb"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/COL5] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 32.05,
+                        "y": 149.0
+                    },
+                    "uuid": "1c5acd83-e547-410b-b82c-3bef7f4ec02a"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/COL13] on In2.Cu, length 3.6539 mm",
+                    "pos": {
+                        "x": 36.9301,
+                        "y": 140.7748
+                    },
+                    "uuid": "8a5597e3-855d-45d2-8b6b-7e356009b28a"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/COL10] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 33.1734,
+                        "y": 149.7141
+                    },
+                    "uuid": "00d235ba-ebbb-4b39-b1a2-ab1ad6aad163"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/ROW5] on In2.Cu, length 5.1774 mm",
+                    "pos": {
+                        "x": 37.5084,
+                        "y": 136.4293
+                    },
+                    "uuid": "928df1a6-56e7-4778-b6ce-d77c42d0f016"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/LED_ROW5] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 67.9124,
+                        "y": 133.321
+                    },
+                    "uuid": "edf31aaf-3a53-45de-a1bd-486f30ca9d95"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/COL4] on In2.Cu, length 0.9967 mm",
+                    "pos": {
+                        "x": 36.8111,
+                        "y": 146.5298
+                    },
+                    "uuid": "5eecf606-252b-483f-b4df-3becbc6cd0aa"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment of SW_R5C4 on Edge.Cuts",
+                    "pos": {
+                        "x": 79.324741,
+                        "y": 129.156894
+                    },
+                    "uuid": "52ce407c-48c7-4988-af09-ed71756ff25b"
+                },
+                {
+                    "description": "Segment on B.Silkscreen",
+                    "pos": {
+                        "x": 68.52,
+                        "y": 126.05
+                    },
+                    "uuid": "78045cfd-ad87-4b43-a15e-831d8d2d5547"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment of SW_R5C10 on Edge.Cuts",
+                    "pos": {
+                        "x": 229.999919,
+                        "y": 126.537206
+                    },
+                    "uuid": "e8653ab9-dabf-4319-876d-c72e3e7dd186"
+                },
+                {
+                    "description": "Segment on B.Silkscreen",
+                    "pos": {
+                        "x": 223.48,
+                        "y": 126.05
+                    },
+                    "uuid": "b5946b87-09f5-47f7-9268-4228233a6290"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R2C8",
+                    "pos": {
+                        "x": 184.405893,
+                        "y": 88.791912
+                    },
+                    "uuid": "00e259bc-d24e-43c0-a413-ba4600496222"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R5C8",
+                    "pos": {
+                        "x": 178.53512,
+                        "y": 133.343793
+                    },
+                    "uuid": "069c8655-b1c5-4fc5-8b08-9821b495eec5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R2C9",
+                    "pos": {
+                        "x": 203.767199,
+                        "y": 82.242091
+                    },
+                    "uuid": "0af469d1-0554-4b3f-8ecc-cfea08ea236d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R2C3",
+                    "pos": {
+                        "x": 53.520008,
+                        "y": 73.800877
+                    },
+                    "uuid": "0b4bafda-6bb2-4262-bf4c-3bba6fb95a5a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R2C6",
+                    "pos": {
+                        "x": 112.594107,
+                        "y": 88.791912
+                    },
+                    "uuid": "171f98f1-7098-4d6f-b932-d2e3ee5ea94c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R3C8",
+                    "pos": {
+                        "x": 188.36661,
+                        "y": 107.425624
+                    },
+                    "uuid": "174e48e8-68ea-4af8-b842-2ce012215f7d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R3C6",
+                    "pos": {
+                        "x": 108.63339,
+                        "y": 107.425624
+                    },
+                    "uuid": "1f39dab7-f74b-4e75-91bb-5ed29853d49c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R1C11",
+                    "pos": {
+                        "x": 239.519274,
+                        "y": 55.167165
+                    },
+                    "uuid": "276343dd-b377-4972-baba-c895df617a0d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R2C5",
+                    "pos": {
+                        "x": 93.232801,
+                        "y": 82.242091
+                    },
+                    "uuid": "27bd9655-78b6-424d-bb9d-72d090b87b86"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R1C3",
+                    "pos": {
+                        "x": 57.480726,
+                        "y": 55.167165
+                    },
+                    "uuid": "2a364a14-b428-411f-b3dd-9f5a732a0fce"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R1C12",
+                    "pos": {
+                        "x": 260.36585,
+                        "y": 55.604985
+                    },
+                    "uuid": "3d4aa3de-4a7c-4eab-b4f5-b20d2486f824"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R3C10",
+                    "pos": {
+                        "x": 227.089223,
+                        "y": 94.325982
+                    },
+                    "uuid": "491886b7-f024-4cf6-af02-7a2f1a294e77"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R3C4",
+                    "pos": {
+                        "x": 69.910777,
+                        "y": 94.325982
+                    },
+                    "uuid": "4d96e438-54c2-441a-8cdf-eb838158ed4b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R2C12",
+                    "pos": {
+                        "x": 264.326567,
+                        "y": 74.238697
+                    },
+                    "uuid": "4e13b1cd-8764-464b-8dec-26eb089b50c2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R5C5",
+                    "pos": {
+                        "x": 96.131137,
+                        "y": 126.469082
+                    },
+                    "uuid": "4f15f994-9246-4e98-aa8a-45b236ecf5e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R5C10",
+                    "pos": {
+                        "x": 222.111922,
+                        "y": 119.728425
+                    },
+                    "uuid": "5907a22f-b4bb-441a-8f68-46be92660209"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R1C9",
+                    "pos": {
+                        "x": 199.806481,
+                        "y": 63.608379
+                    },
+                    "uuid": "5aac4ed8-1cb3-4091-958d-b3059ec2150c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R1C8",
+                    "pos": {
+                        "x": 180.445175,
+                        "y": 70.158201
+                    },
+                    "uuid": "5e593ca0-2c06-403b-b34d-900ffc101d2a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R2C11",
+                    "pos": {
+                        "x": 243.479992,
+                        "y": 73.800877
+                    },
+                    "uuid": "63c68d59-25bc-45b0-bf50-579b4ee6fc22"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R2C2",
+                    "pos": {
+                        "x": 32.673433,
+                        "y": 74.238697
+                    },
+                    "uuid": "69109aff-21e5-46de-9cb5-3154b5e20b84"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R1C6",
+                    "pos": {
+                        "x": 116.554825,
+                        "y": 70.158201
+                    },
+                    "uuid": "75d37802-d2d9-495d-aed6-36f8dc0ab0e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R1C2",
+                    "pos": {
+                        "x": 36.63415,
+                        "y": 55.604985
+                    },
+                    "uuid": "9433dbbd-876c-4335-9ed6-d45ba0f062c5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R3C11",
+                    "pos": {
+                        "x": 247.440709,
+                        "y": 92.434588
+                    },
+                    "uuid": "9e8d39ee-eca6-42d6-a461-4668385b39e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R5C6",
+                    "pos": {
+                        "x": 118.46488,
+                        "y": 133.343793
+                    },
+                    "uuid": "a566c77b-26e8-4e33-9b8a-f6a34f807aba"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R3C5",
+                    "pos": {
+                        "x": 89.272083,
+                        "y": 100.875803
+                    },
+                    "uuid": "a9acb4b4-396f-488f-a4a0-b67e0a00a604"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R1C5",
+                    "pos": {
+                        "x": 97.193519,
+                        "y": 63.608379
+                    },
+                    "uuid": "aa194339-4262-4ebf-88a0-1509e07093cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R2C10",
+                    "pos": {
+                        "x": 223.128506,
+                        "y": 75.69227
+                    },
+                    "uuid": "b73c5189-744a-4ed3-bdfa-8d6b949896fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R3C9",
+                    "pos": {
+                        "x": 207.727917,
+                        "y": 100.875803
+                    },
+                    "uuid": "b755620a-fb3d-4797-84c0-29be8e14844f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R1C10",
+                    "pos": {
+                        "x": 219.167788,
+                        "y": 57.058558
+                    },
+                    "uuid": "c058c822-3d3d-44de-9168-ea9e24d7a050"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R5C9",
+                    "pos": {
+                        "x": 200.868863,
+                        "y": 126.469082
+                    },
+                    "uuid": "c52db0cd-889a-4454-9c4b-df3d9e8f0a6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R5C4",
+                    "pos": {
+                        "x": 74.888078,
+                        "y": 119.728425
+                    },
+                    "uuid": "cb2a6acb-c69b-4589-a9e6-af1308342cc1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R3C2",
+                    "pos": {
+                        "x": 28.712715,
+                        "y": 92.872409
+                    },
+                    "uuid": "d6fa7b1b-bfef-4397-b580-99bf07bff027"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R1C4",
+                    "pos": {
+                        "x": 77.832212,
+                        "y": 57.058558
+                    },
+                    "uuid": "da08b292-530e-4af6-9de6-4ceb721a4f7d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R2C4",
+                    "pos": {
+                        "x": 73.871494,
+                        "y": 75.69227
+                    },
+                    "uuid": "f0f37253-d254-4965-96c4-1020156e0185"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R3C3",
+                    "pos": {
+                        "x": 49.559291,
+                        "y": 92.434588
+                    },
+                    "uuid": "fb94f3ea-e269-4390-a232-7d19020c484b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint SW_R3C12",
+                    "pos": {
+                        "x": 268.287285,
+                        "y": 92.872409
+                    },
+                    "uuid": "fd6a6c44-6c76-4150-942f-8487b23b6d00"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Text thickness out of range (TrueType font characters with insufficient stroke weight)",
+            "items": [
+                {
+                    "description": "PCB text 'C36-PCB-v1A' on B.Silkscreen",
+                    "pos": {
+                        "x": 285.5,
+                        "y": 137.0
+                    },
+                    "uuid": "5c77347e-2b19-4c5c-a8da-8c0025069115"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        }
+    ]
+}

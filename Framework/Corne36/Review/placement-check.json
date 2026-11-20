@@ -1,0 +1,18 @@
+{
+  "PCB": {
+    "keys": 36,
+    "removed": 6,
+    "tracks_removed": 3301,
+    "tracks_retained": 1433,
+    "prior_exclusions_removed": 0,
+    "fixed_footprints_identical_to_source": 59,
+    "board_level_edges_identical_to_source": 0
+  },
+  "AluPlate": {
+    "removed": 6,
+    "keys": 36,
+    "prior_exclusions_removed": 0,
+    "fixed_footprints_identical_to_source": 7,
+    "board_level_edges_identical_to_source": 0
+  }
+}
