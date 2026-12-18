@@ -1,0 +1,33 @@
+Framework/Corne36/PCB/Corne36-PCB.kicad_pcb
+  s_2ee233a1942f88::t_b3b68051b1ebaa 34006,34018,34044,34058,34072,34086,34100
+Framework/Corne36/PCB/Corne36-PCB.kicad_sch
+  s_2ee233a1942f88::t_5cf62c60189010 571
+Framework/Corne36/PCB/Corne36.pretty/QFN-48-1EP_6x6mm_P0.4mm_EP4.2x4.2mm_BoardVias_Corne36_U3.kicad_mod
+  s_2ee233a1942f88::t_4a2df62916b54e 9-10,12-16
+Framework/Corne36/README.md
+  s_2ee233a1942f88::t_8353731fce1f14 24-27
+Framework/Corne36/Review/BOM-review-only.csv
+  s_2ee233a1942f88::t_883ff4ad1f0acd 18
+Framework/Corne36/Review/CPL-review-only.csv
+  s_2ee233a1942f88::t_37b3ac5de516e3 48
+Framework/Corne36/Review/DRC-PCB.json
+  s_2ee233a1942f88::t_84101f89bf3499 4
+Framework/Corne36/Review/ERC.json
+  s_2ee233a1942f88::t_cd192b99781e9f 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "29344b48ded870820c70129f7c70fcf0e44c135a",
+  "prompts": {},
+  "sessions": {
+    "s_2ee233a1942f88": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2898b-525e-75a3-9826-58b29fa24b05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "vcombey <vincent.combey@gmail.com>"
+    }
+  }
+}
