@@ -21,6 +21,10 @@ Request epoxy fill and copper caps for [39 vias overlapping paste](Review/paste-
 
 The [BOM](Review/BOM-review-only.csv) and [CPL](Review/CPL-review-only.csv) cover 48 bottom placements across 18 part numbers. Package names describe the base packages. They omit the 36 separately fitted OKMs. The inherited supplier offsets for C25/C26 (+180°), U2 (−90°) and R12 (+90°) are already applied. Check the supplier preview for polarity, pin 1, rotations and centering, including R12, before approval. Request inspection of hidden joints on U1, U2 and U3.
 
+Use the two CSV files together. U3 is the IS31FL3733-QFLS4-TR (JLCPCB C506251). The JLCPCB preview for this part needed a +90° offset to align pin 1 with the bottom-side triangle. The CPL already includes it (315°). Leave the KiCad footprint at −135° and recheck pin 1 against the bottom copper in the final placement proof. The previous IS31FL3733B variant used 225° in the CPL. A substitution needs a new placement check.
+
+Keep configuration bits D5–D3 at zero for the [IS31FL3733](https://www.lumissil.com/assets/pdf/core/IS31FL3733_DS.pdf). They are reserved on this part. The reviewed firmware uses the default zero setting. Verify LED operation on the prototype.
+
 Before connecting to the laptop, inspect the assembly and test for shorts. Use a current-limited fixture to check supply rails, boot, recovery, USB enumeration, sleep and wake current. Test every switch, chords, diode direction and every LED channel after fitting the modules.
 
 ## Reproduce the checks

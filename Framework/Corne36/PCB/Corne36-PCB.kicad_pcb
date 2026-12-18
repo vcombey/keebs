@@ -34003,7 +34003,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "IS31FL3733B-QF"
+		(property "Value" "IS31FL3733-QF"
 			(at 0 -4.329999 45)
 			(layer "B.Fab")
 			(uuid "5ce333f4-faef-4118-9be4-958c046957da")
@@ -34015,7 +34015,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.lumissil.com/assets/pdf/core/IS31FL3733B_DS.pdf"
+		(property "Datasheet" "https://www.lumissil.com/assets/pdf/core/IS31FL3733_DS.pdf"
 			(at 0 0 45)
 			(layer "B.Fab")
 			(hide yes)
@@ -34041,7 +34041,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "IS31FL3733B-QFLS4-TR"
+		(property "MPN" "IS31FL3733-QFLS4-TR"
 			(at 0 0 225)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34055,7 +34055,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Mouser" "870-IS31FL3733BQFLS4 "
+		(property "Mouser" ""
 			(at 0 0 225)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34069,7 +34069,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Digikey" "2521-IS31FL3733B-QFLS4-CT-ND"
+		(property "Digikey" ""
 			(at 0 0 225)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34083,7 +34083,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C5362338"
+		(property "LCSC" "C506251"
 			(at 0 0 225)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34097,7 +34097,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC-Alt" "C506251"
+		(property "LCSC-Alt" ""
 			(at 0 0 225)
 			(unlocked yes)
 			(layer "B.Fab")
