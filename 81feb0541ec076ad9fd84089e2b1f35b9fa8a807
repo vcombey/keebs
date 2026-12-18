@@ -1,0 +1,41 @@
+Framework/Corne36/AluPlate/Corne36-AluPlate.kicad_pcb
+  s_b1dad45d4f0f39::t_e558249e041bac 1-13443
+Framework/Corne36/AluPlate/Corne36-AluPlate.kicad_pro
+  s_b1dad45d4f0f39::t_58b6f776c08ccd 1-671
+Framework/Corne36/AluPlate/fp-lib-table
+  s_b1dad45d4f0f39::t_97579fd3cf3671 1-4
+Framework/Corne36/PCB/Corne36-PCB.kicad_pcb
+  s_b1dad45d4f0f39::t_ca469f0d53ee82 1-85776
+Framework/Corne36/PCB/Corne36-PCB.kicad_pro
+  s_b1dad45d4f0f39::t_0481e4855f7b40 1-1021
+Framework/Corne36/PCB/fp-lib-table
+  s_b1dad45d4f0f39::t_3bee341d5c4679 1
+Framework/Corne36/README.md
+  s_b1dad45d4f0f39::t_81b1c63fdfd75e 1-19
+Framework/Corne36/Review/Corne36-plan-A4.pdf
+  s_b1dad45d4f0f39::t_17724a21e1c9e3 1-74
+Framework/Corne36/Review/DRC-AluPlate.json
+  s_b1dad45d4f0f39::t_a2873a9b2d492f 1-45
+Framework/Corne36/Review/DRC-PCB.json
+  s_b1dad45d4f0f39::t_d29b4e87589fd3 1-4258
+Framework/Corne36/Review/geometry.json
+  s_b1dad45d4f0f39::t_0318a0191587b1 1-246
+Framework/Corne36/Review/placement-check.json
+  s_b1dad45d4f0f39::t_b2aacdd7cc7fe2 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "81feb0541ec076ad9fd84089e2b1f35b9fa8a807",
+  "prompts": {},
+  "sessions": {
+    "s_b1dad45d4f0f39": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18c99-9153-7a80-85f6-1bd33d96acb0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "vcombey <vincent.combey@gmail.com>"
+    }
+  }
+}
