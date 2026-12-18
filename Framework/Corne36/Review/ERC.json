@@ -1,0 +1,46 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-18T17:47:42",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/66956684-7b82-4bc3-9adf-3f8cede8982a",
+            "violations": []
+        },
+        {
+            "path": "/Switches/",
+            "uuid_path": "/66956684-7b82-4bc3-9adf-3f8cede8982a/e9b05c72-a695-45bf-906a-e21a31780b96",
+            "violations": []
+        },
+        {
+            "path": "/LEDs/",
+            "uuid_path": "/66956684-7b82-4bc3-9adf-3f8cede8982a/32b62554-be6e-4a52-9e83-bc8ffbe6a8eb",
+            "violations": []
+        }
+    ],
+    "source": "Corne36-PCB.kicad_sch"
+}

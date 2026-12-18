@@ -1,1 +1,3 @@
-(fp_lib_table (version 7) (lib (name "Framework")(type "KiCad")(uri "${KIPRJMOD}/../../Framework.pretty")(options "")(descr "")) (lib (name "Corne42")(type "KiCad")(uri "${KIPRJMOD}/../../Corne42.pretty")(options "")(descr "Reviewed Corne42 adaptations")))
+(fp_lib_table (version 7) (lib (name "Framework")(type "KiCad")(uri "${KIPRJMOD}/../../Framework.pretty")(options "")(descr "")) (lib (name "Corne42")(type "KiCad")(uri "${KIPRJMOD}/../../Corne42.pretty")(options "")(descr "Reviewed Corne42 adaptations"))
+(lib (name "Corne36")(type "KiCad")(uri "${KIPRJMOD}/Corne36.pretty")(options "")(descr "Thermal vias placed on board"))
+)

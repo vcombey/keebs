@@ -1,0 +1,9 @@
+{
+  "qmk": "6c8852ebb00a7d3a02040e29363ce7779627125a",
+  "toolchain": "Arm GNU 14.2.rel1",
+  "flash_bytes": 30200,
+  "uf2_blocks": 118,
+  "uf2_sha256": "71a9265cb608ac72ea5990bb23db512e21f575c810ee6128d0e4d1e7eeac7da5",
+  "elf_payload_match": true,
+  "hardware_tested": false
+}
